@@ -1,5 +1,5 @@
 # INTERFACING-OF-STEPPER-MOTOR-WITH-ARM-PROCESSOR.
-# EZHILARASAN R 212224060077
+# JENITA JAYASEELI I 212225060105
 # AIM
 To interface a stepper motor with the ARM LPC1768 microcontroller and control its rotation using GPIO programming.
 
